@@ -1,0 +1,13 @@
+body {
+    margin: 0;
+    font-family: system-ui, 'Segoe UI', sans-serif;
+}
+
+#root {
+    width: 1126px;
+    max-width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    border-inline: 1px solid #e5e4e7;
+    padding: 8px 0 24px;
+}
